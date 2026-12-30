@@ -1,0 +1,10 @@
+# Hazardous Item Dataset — Pressurized Containers / Gas Cylinders
+# Standard YOLO object detection dataset configuration
+
+path: .
+train: images/train
+val: images/val
+
+nc: 1
+names:
+  0: pressurized_cylinder

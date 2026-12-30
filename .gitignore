@@ -1,0 +1,9 @@
+myenv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.zip
+pressurized_cylinder.v1-pressurized_cylinders.yolov11/
+docs/SPEAKER_NOTES.md
+docs/presentation.pdf
